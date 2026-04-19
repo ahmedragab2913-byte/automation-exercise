@@ -32,7 +32,7 @@ Make sure you have installed:
 ## 🚀 Getting Started
 
  1. Clone the repository
-```bash
+bash
 git clone https://github.com/ahmedragab2913-byte/automation-exercise.git
 cd automation-exercise
 2. Install dependencies
